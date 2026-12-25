@@ -7,22 +7,22 @@
 
 ## Bitcoin
 
-**Price:** $48,197.00 (in USD) & ₹44,82,628.00 (in INR)
+**Price:** $49,473.00 (in USD) & ₹45,94,571.00 (in INR)
 
 ## Ethereum
 
-**Price:** $1,562.90 (in USD) & ₹1,45,359.00 (in INR)
+**Price:** $1,569.12 (in USD) & ₹1,45,724.00 (in INR)
 
 ## Solana
 
-**Price:** $60.45 (in USD) & ₹5,622.51 (in INR)
+**Price:** $61.57 (in USD) & ₹5,717.83 (in INR)
 
 ## Tether
 
-**Price:** $1.00 (in USD) & ₹92.93 (in INR)
+**Price:** $1.00 (in USD) & ₹92.83 (in INR)
 
 ## Dogecoin
 
-**Price:** $0.05 (in USD) & ₹4.65 (in INR)
+**Price:** $0.05 (in USD) & ₹4.66 (in INR)
 
-> _Last Updated: 12/24/2026, 11:17:38 AM (in GMT)_
+> _Last Updated: 12/25/2026, 2:18:37 AM (in GMT)_
